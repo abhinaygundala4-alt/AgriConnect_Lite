@@ -11,6 +11,17 @@ It solves a practical Indian agri-market problem: small and mid-scale farmers of
 
 > **Honest implementation note:** This is a functional, deployed full-stack MVP built for the Frigga Cloud Software Developer Intern technical assessment — not a production-certified commerce platform. Core auth, crop CRUD, atomic ordering, stock restoration, cancellation, and live MongoDB Atlas persistence are implemented and tested. Online payments, image uploads, HTTP-only cookie auth, and multi-document MongoDB transactions are noted as future enhancements.
 
+## Technologies used
+
+| Layer | Stack |
+|---|---|
+| **Frontend** | React 18, Vite 6, React Router DOM 7, Axios, Lucide React, Plain Modular CSS |
+| **Backend** | Node.js 20+ (ES Modules), Express.js 4, Mongoose 8, `jsonwebtoken`, `bcryptjs`, `zod`, `helmet`, `cors`, `express-rate-limit`, `dotenv`, `morgan` |
+| **Database** | MongoDB Atlas (production), `mongodb-memory-server` (automated tests & optional zero-setup local demo) |
+| **Testing** | Node.js test runner (`node --test`), Supertest |
+| **Deployment** | MongoDB Atlas, Render (backend), Vercel (frontend) |
+| **AI Tool** | [Code0 VS Code Extension (`frigga.code0`)](https://marketplace.visualstudio.com/items?itemName=frigga.code0) |
+
 ## 1. Requirements
 
 - Node.js 20+
