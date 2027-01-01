@@ -2,10 +2,10 @@
 
 A full-stack **MERN** web application connecting small and mid-scale Indian farmers directly with buyers for transparent, fresh produce trading.
 
-> **Live Demo** *(update after deploying)*
-> - **Frontend (Vercel):** `https://<your-app>.vercel.app`
-> - **Backend API (Render):** `https://<your-api>.onrender.com/api/health`
-> - **GitHub Repository:** `https://github.com/abhinaygundala4-alt/AgriConnect_Lite`
+> **Live Demo**
+> - **Frontend (Vercel):** https://agri-connect-lite.vercel.app
+> - **Backend API (Render):** https://agriconnect-lite.onrender.com/api/health
+> - **GitHub Repository:** https://github.com/abhinaygundala4-alt/AgriConnect_Lite
 
 ---
 
